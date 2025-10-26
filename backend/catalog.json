@@ -1,0 +1,7 @@
+[
+  {"id": "frock_black", "type": "frock", "color": "black", "occasion": ["party", "evening"], "gender": "girls"},
+  {"id": "frock_red", "type": "frock", "color": "red", "occasion": ["party"], "gender": "girls"},
+  {"id": "casual_jeans_shirt", "type": "jeans+shirt", "color": "blue", "occasion": ["casual"], "gender": "girls"},
+  {"id": "formal_dress", "type": "dress", "color": "navy", "occasion": ["formal"], "gender": "girls"},
+  {"id": "floral_sundress", "type": "sundress", "color": "floral", "occasion": ["summer", "party"], "gender": "girls"}
+]
